@@ -1,0 +1,9 @@
+[
+  {
+    "hotel_id": "2db6323a-d610-4f0c-a5c0-951c86816c3e",
+    "name": "Hotel Tec",
+    "location": "Monterrey",
+    "total_rooms": 2,
+    "available_rooms": 2
+  }
+]
